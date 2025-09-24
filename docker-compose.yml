@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  apitarea:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: apitarea
+    ports:
+      - "80:80"
